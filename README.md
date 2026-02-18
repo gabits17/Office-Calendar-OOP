@@ -1,5 +1,5 @@
 # Office Calendar: Event and Meetings Management
-A console based Java application that simulates a **calendar system for managing company events and meetings**, giving its priority, time, topics and the user's account type. This project was developed as part of the **Object-Oriented Programming** course. It demonstrates **Interfaces**, **Inheritance**, **Exception handling**, **Encapsulation**, **Polymorphism** and **Separation of Concerns** OOP concepts.
+A console based Java application that simulates a **calendar system for managing company events and meetings**, giving its priority, time, topics and the user's account type. This project was developed as part of the **Object-Oriented Programming** course, demonstrating concepts such as **Interfaces**, **Inheritance**, **Exception handling**, **Encapsulation**, **Polymorphism** and **Separation of Concerns**.
 
 ## Overview
 Office-Calendar allows the users from a company to:
