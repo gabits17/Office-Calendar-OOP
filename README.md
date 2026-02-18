@@ -1,8 +1,8 @@
 # Office Calendar: Event and Meetings Management
-A console based Java application that simulates a **calendar system for managing company events and meetings**, giving its priority, time, topics and the user's account type. This project was developed as part of the **Object-Oriented Programming** course.
+A console based Java application that simulates a **calendar system for managing company events and meetings**, giving its priority, time, topics and the user's account type. This project was developed as part of the **Object-Oriented Programming** course. It demonstrates **Interfaces**, **Inheritance**, **Exception handling**, **Encapsulation**, **Polymorphism** and **Separation of Concerns** OOP concepts.
 
 ## Overview
-Office-Calendar allows a company users to:
+Office-Calendar allows the users from a company to:
 - Register different types of accounts (`register <email>`)
 - List all accounts registered (`accounts`)
 - Create and manage events (`create <email> <event> <priority> <date> <hour> <topics>`)
@@ -23,8 +23,6 @@ Office-Calendar allows a company users to:
 - **Manager**
   - Can create both medium and high-priority events
   - Can accept/decline invitations freely
- 
-This project demonstrates **Interfaces**, **Inheritance**, **Exception handling**, **Encapsulation**, **Polymorphism** and **Separation of Concerns** OOP concepts.
 
 ### To Run
 1. Clone the repo `git repo <url>`
